@@ -8,9 +8,8 @@
 
 ## Unit 3: Quadratic Functions
 
-Content will appear here as students contribute.
+- [Unit 3 Quadratic Functions Study Guide](unit-3-quadratics-study-guide.md)
 
 ## Contribute
 
 Use the prompts in [`../../../../prompts`](../../../../prompts) and open a pull request.
-

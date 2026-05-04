@@ -1,5 +1,7 @@
 # How To Use This Course Folder
 
+> Unofficial student-created study material. Check important facts before relying on it.
+
 This folder is for unofficial Algebra 2 study material created by students.
 
 Use it to:
@@ -24,4 +26,3 @@ Do not use it to:
 4. Save the page in this folder.
 5. Add a link in `README.md`.
 6. Open a pull request.
-
