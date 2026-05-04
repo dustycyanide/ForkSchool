@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StudyRepo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../README.md" aria-label="StudyRepo home">
+        <span class="brand-mark">SR</span>
+        <span>
+          <strong>StudyRepo</strong>
+          <small>GitHub-native study commons</small>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="../schools/erie-high/README.md">Schools</a>
+        <a href="../prompts/make-study-guide.md">Prompts</a>
+        <a href="../CONTRIBUTING.md">Contribute</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Erie High pilot</p>
+          <h1>Study guides your classmates can improve.</h1>
+          <p class="lede">Browse student-made notes, quizzes, and flashcards. Use Gemini prompts to turn your own notes into a pull request.</p>
+          <div class="actions">
+            <a class="button primary" href="../schools/erie-high/math/algebra-2/README.md">Open Algebra 2</a>
+            <a class="button" href="../prompts/make-study-guide.md">Copy a Prompt</a>
+          </div>
+        </div>
+        <aside class="status-panel" aria-label="Repository status">
+          <div>
+            <span class="stat" id="page-count">0</span>
+            <span>study pages</span>
+          </div>
+          <div>
+            <span class="stat">1</span>
+            <span>pilot school</span>
+          </div>
+          <div>
+            <span class="stat">0</span>
+            <span>signups needed</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="toolbar" aria-label="Content filters">
+        <label>
+          Search
+          <input id="search" type="search" placeholder="quadratics, quiz, flashcards">
+        </label>
+        <label>
+          Type
+          <select id="type-filter">
+            <option value="">All types</option>
+          </select>
+        </label>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Browse Study Material</h2>
+          <a href="../CONTRIBUTING.md">Add yours</a>
+        </div>
+        <div id="cards" class="cards" aria-live="polite"></div>
+      </section>
+
+      <section class="contribute-band">
+        <div>
+          <h2>Turn rough notes into a useful page.</h2>
+          <p>Copy a prompt, paste in your notes, check the result, and submit a PR. Keep it original, safe, and useful.</p>
+        </div>
+        <a class="button primary" href="../prompts/turn-notes-into-page.md">Use Gemini Prompt</a>
+      </section>
+    </main>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,15 @@
+name: Content Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  content-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check study content
+        run: bash scripts/check-content.sh
+
