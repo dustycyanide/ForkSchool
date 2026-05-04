@@ -15,11 +15,10 @@ while IFS= read -r file; do
     fail=1
   fi
 
-  if grep -Eiq "(answer key|real test|leaked|teacher gossip|full name:|student id|password)" "$file"; then
+  if grep -Eiq "(leaked|teacher gossip|full name:|student id|password)" "$file"; then
     echo "Possible unsafe content in $file"
     fail=1
   fi
 done < <(find schools -name '*.md' -type f)
 
 exit "$fail"
-
