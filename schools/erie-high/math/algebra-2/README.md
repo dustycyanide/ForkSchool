@@ -9,6 +9,8 @@
 ## Unit 3: Quadratic Functions
 
 - [Unit 3 Quadratic Functions Study Guide](unit-3-quadratics-study-guide.md)
+- [Unit 3 Quadratics Flashcards](unit-3-quadratics-flashcards.md)
+- [Unit 3 Quadratics Practice Quiz](unit-3-quadratics-practice-quiz.md)
 
 ## Contribute
 
