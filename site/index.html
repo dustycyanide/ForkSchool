@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>StudyRepo</title>
+    <link rel="icon" href="data:,">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -16,66 +17,171 @@
         </span>
       </a>
       <nav aria-label="Primary">
+        <a href="#browse-title">Find</a>
+        <a href="#create-title">Create</a>
         <a href="../schools/erie-high/README.md">Schools</a>
-        <a href="../prompts/make-study-guide.md">Prompts</a>
         <a href="../CONTRIBUTING.md">Contribute</a>
       </nav>
     </header>
 
     <main>
-      <section class="hero">
-        <div>
-          <p class="eyebrow">Erie High pilot</p>
-          <h1>Study guides your classmates can improve.</h1>
-          <p class="lede">Browse student-made notes, quizzes, and flashcards. Use Gemini prompts to turn your own notes into a pull request.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Student-built study commons</p>
+          <h1 id="hero-title">Find it. Make it. Share it back.</h1>
+          <p class="lede">Search class notes, study guides, quizzes, flashcards, review sheets, formulas, and anything else students create. Use Gemini to turn rough notes into a clean page, then contribute it so your classmates can use it too.</p>
           <div class="actions">
-            <a class="button primary" href="../schools/erie-high/math/algebra-2/README.md">Open Algebra 2</a>
-            <a class="button" href="../prompts/make-study-guide.md">Copy a Prompt</a>
+            <a class="button primary" href="#browse-title">Find Content</a>
+            <a class="button" href="#create-title">Create Content</a>
           </div>
         </div>
-        <aside class="status-panel" aria-label="Repository status">
-          <div>
-            <span class="stat" id="page-count">0</span>
-            <span>study pages</span>
+        <div class="hero-media" aria-label="StudyRepo preview">
+          <img src="assets/studyrepo-hero.png" alt="Colorful high school study table with notebooks, quiz cards, and a laptop showing a repository-style interface.">
+          <div class="repo-card">
+            <span>Commons loop</span>
+            <strong>search -> remix -> review -> share</strong>
           </div>
-          <div>
-            <span class="stat">1</span>
-            <span>pilot school</span>
-          </div>
-          <div>
-            <span class="stat">0</span>
-            <span>signups needed</span>
-          </div>
-        </aside>
+        </div>
       </section>
 
-      <section class="toolbar" aria-label="Content filters">
-        <label>
-          Search
-          <input id="search" type="search" placeholder="quadratics, quiz, flashcards">
-        </label>
-        <label>
-          Type
-          <select id="type-filter">
-            <option value="">All types</option>
-          </select>
-        </label>
+      <section class="signal-strip" aria-label="Project status">
+        <div>
+          <span class="stat" id="page-count">0</span>
+          <span>study pages</span>
+        </div>
+        <div>
+          <span class="stat" id="course-count">0</span>
+          <span>live courses</span>
+        </div>
+        <div>
+          <span class="stat" id="type-count">0</span>
+          <span>content types</span>
+        </div>
+        <a href="../README.md">Star it if it helped</a>
       </section>
 
-      <section>
+      <section class="pathways" aria-label="Quick paths">
+        <a class="pathway math" href="../schools/erie-high/math/algebra-2/unit-3-quadratics-study-guide.md">
+          <span>Study Guide</span>
+          <strong>Learn the topic</strong>
+          <small>definitions, examples, common mistakes, practice</small>
+        </a>
+        <a class="pathway quiz" href="../schools/erie-high/math/algebra-2/unit-3-quadratics-practice-quiz.md">
+          <span>Practice Quiz</span>
+          <strong>Check what stuck</strong>
+          <small>original questions with answers</small>
+        </a>
+        <a class="pathway cards-path" href="../schools/erie-high/math/algebra-2/unit-3-quadratics-flashcards.md">
+          <span>Flashcards</span>
+          <strong>Fast review mode</strong>
+          <small>terms, forms, roots, discriminants</small>
+        </a>
+      </section>
+
+      <section class="content-shell" aria-labelledby="browse-title">
         <div class="section-heading">
-          <h2>Browse Study Material</h2>
+          <div>
+            <p class="eyebrow">Browse the commons</p>
+            <h2 id="browse-title">Find something useful before the next test.</h2>
+          </div>
           <a href="../CONTRIBUTING.md">Add yours</a>
         </div>
+
+        <div class="toolbar" aria-label="Content filters">
+          <label>
+            Search
+            <input id="search" type="search" placeholder="quadratics, formulas, essay prep">
+          </label>
+          <label>
+            Type
+            <select id="type-filter">
+              <option value="">All types</option>
+            </select>
+          </label>
+          <label>
+            Course
+            <select id="course-filter">
+              <option value="">All courses</option>
+            </select>
+          </label>
+        </div>
+
         <div id="cards" class="cards" aria-live="polite"></div>
       </section>
 
-      <section class="contribute-band">
-        <div>
-          <h2>Turn rough notes into a useful page.</h2>
-          <p>Copy a prompt, paste in your notes, check the result, and submit a PR. Keep it original, safe, and useful.</p>
+      <section class="create-shell" aria-labelledby="create-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Create for the commons</p>
+            <h2 id="create-title">Turn any useful class material into a page.</h2>
+          </div>
+          <a href="../prompts/turn-notes-into-page.md">Prompt library</a>
         </div>
-        <a class="button primary" href="../prompts/turn-notes-into-page.md">Use Gemini Prompt</a>
+
+        <div class="creator">
+          <form id="creator-form" class="creator-form">
+            <label>
+              Starter type
+              <select id="create-type">
+                <option>Study guide</option>
+                <option>Practice quiz</option>
+                <option>Class notes</option>
+                <option>Flashcards</option>
+                <option>Vocabulary list</option>
+                <option>Formula sheet</option>
+                <option>Essay prep</option>
+                <option>Finals review</option>
+                <option>Simple explanation</option>
+              </select>
+            </label>
+            <label>
+              Custom type
+              <input id="create-custom-type" type="text" placeholder="Lab review, debate prep, map drill">
+            </label>
+            <label>
+              Title
+              <input id="create-title-input" type="text" placeholder="Unit 4 factoring review">
+            </label>
+            <label>
+              School
+              <input id="create-school" type="text" value="Erie High School">
+            </label>
+            <label>
+              Subject
+              <input id="create-subject" type="text" value="Math">
+            </label>
+            <label>
+              Course
+              <input id="create-course" type="text" value="Algebra 2">
+            </label>
+            <label class="wide">
+              Rough notes or topic list
+              <textarea id="create-notes" rows="7" placeholder="Paste notes, confusing topics, vocabulary, formulas, or quiz ideas here."></textarea>
+            </label>
+          </form>
+
+          <div class="creator-output" aria-live="polite">
+            <p class="eyebrow">Ready for Gemini</p>
+            <p class="meta">Suggested path</p>
+            <code id="suggested-path">schools/erie-high/math/algebra-2/new-study-guide.md</code>
+            <textarea id="generated-prompt" rows="12" readonly></textarea>
+            <a class="button primary" href="../CONTRIBUTING.md">Open Contribution Guide</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contribute-band" aria-labelledby="contribute-title">
+        <div>
+          <p class="eyebrow">How it grows</p>
+          <h2 id="contribute-title">Every useful page makes the next search better.</h2>
+        </div>
+        <ol class="steps">
+          <li>Find the closest existing page.</li>
+          <li>Create or improve content.</li>
+          <li>Check it for accuracy and safety.</li>
+          <li>Open a pull request.</li>
+        </ol>
+        <a class="button primary" href="../README.md">Star The Repo</a>
       </section>
     </main>
 
@@ -83,4 +189,3 @@
     <script src="app.js"></script>
   </body>
 </html>
-
